@@ -6,10 +6,10 @@
 **Institution:** Chitkara University  
 **Program:** BBA FinTech  
 **Lab:** 1 — Zero-Shot Prompting  
-**Student:** [Full Name]  
-**Student ID:** [ID]  
+**Student:** ishita
+**Student ID:** 2620992621
 **Academic Session:** 2026–2027  
-**AI Tool/Model:** [Tool and model used]  
+**AI Tool/Model:** chatgpt  
 **Status:** Educational Prototype
 
 ---
@@ -307,8 +307,8 @@ This project follows these principles:
 
 ## 13. Author
 
-**Student Name:** [Your Name]  
-**Student ID:** [Your ID]  
+**Student Name:** ishita 
+**Student ID:** 2620992621
 **Program:** BBA FinTech  
 **University:** Chitkara University
 
